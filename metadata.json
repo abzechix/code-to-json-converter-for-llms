@@ -1,0 +1,5 @@
+{
+  "name": "Code to JSON Converter for LLMs",
+  "description": "An application to help convert code from a file structure into a single JSON object. This format is ideal for sharing code with Large Language Models for tasks like debugging, explanation, or feature development.",
+  "requestFramePermissions": []
+}
